@@ -17,7 +17,7 @@
     "html2canvas": "^1.4.1",
     "jspdf": "^3.0.1",
     "nanoid": "^5.1.5",
-    "next": "15.4.7",
+    "next": "15.4.10",
     "papaparse": "^5.5.3",
     "pptxgenjs": "^4.0.1",
     "react": "19.1.0",
